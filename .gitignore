@@ -1,16 +1,18 @@
-# Environment variables
+# Environment variables / secrets
 .env
 
-# Virtual environment
+# Virtual environments
 venv/
 .venv/
 
-# Python
+# Python cache
 __pycache__/
 *.py[cod]
+*$py.class
 
 # IDE
 .vscode/
+.idea/
 
 # OS
 .DS_Store
@@ -18,3 +20,11 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Docker
+docker-compose.override.yml
+
+# Local database / data
+*.db
+*.sqlite
+*.sqlite3
